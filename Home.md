@@ -1,8 +1,9 @@
 Welcome to the railslink wiki!
 
 # How to contribute
-1. fork the repo
-2. send pull request to `develop` branch
+0. Join our Slack channel from http://www.rubyonrails.link/
+1. Fork the repo
+2. Send pull request to `develop` branch
 
 
 # Roadmap
