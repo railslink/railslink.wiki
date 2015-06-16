@@ -1,5 +1,10 @@
 Welcome to the railslink wiki!
 
+# How to contribute
+1. fork the repo
+2. send pull request
+
+
 # Roadmap
 
 - Basic contents
