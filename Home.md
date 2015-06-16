@@ -2,7 +2,7 @@ Welcome to the railslink wiki!
 
 # How to contribute
 1. fork the repo
-2. send pull request
+2. send pull request to `develop` branch
 
 
 # Roadmap
