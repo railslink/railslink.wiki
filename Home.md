@@ -1,0 +1,19 @@
+Welcome to the railslink wiki!
+
+# Roadmap
+
+- Basic contents
+ + favicon
+ + "Already a member? Click here to log in" link
+ + Google Analytics
+ + Open Graph meta tags
+ + more description (esp for first-time Slack users)
+ + admin list
+ + contributor list
+ + open-source project (about this repo)
+
+- Advanced contents
+ + Live total member count
+ + Map showing member countries
+ + Live channel list & recent messages
+ + OAuth powered content
