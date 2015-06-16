@@ -8,8 +8,6 @@ Welcome to the railslink wiki!
 # Roadmap
 
 - Basic contents
- + favicon
- + "Already a member? Click here to log in" link
  + Google Analytics
  + Open Graph meta tags
  + more description (esp for first-time Slack users)
