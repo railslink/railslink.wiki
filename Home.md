@@ -17,3 +17,9 @@ Welcome to the railslink wiki!
  + Map showing member countries
  + Live channel list & recent messages
  + OAuth powered content
+
+- Integration
+ + Code Climate (free for OSS)
+ + Pingdom, or other monitoring service
+ + Codeship, or other CI tools
+ + Sauce Labs (free for OSS)
