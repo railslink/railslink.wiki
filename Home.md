@@ -16,6 +16,7 @@ Welcome to the railslink wiki!
  + open-source project (about this repo)
 
 - Advanced contents
+ + show registration form on main page, via remote ajax link
  + Live total member count
  + Map showing member countries
  + Live channel list & recent messages
