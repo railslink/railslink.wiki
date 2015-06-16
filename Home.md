@@ -21,5 +21,7 @@ Welcome to the railslink wiki!
 - Integration
  + Code Climate (free for OSS)
  + Pingdom, or other monitoring service
+ + Exception tracking service like Rollbar
  + Codeship, or other CI tools
  + Sauce Labs (free for OSS)
+ + Detectify
