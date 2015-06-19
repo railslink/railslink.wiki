@@ -9,7 +9,6 @@ Welcome to the railslink wiki!
 # Roadmap
 
 - Basic contents
- + Google Analytics
  + Who are we
  + What is Slack?
  + What kinds of channels do you have?
@@ -28,7 +27,6 @@ Welcome to the railslink wiki!
  + OAuth powered content
 
 - Integration
- + Code Climate (free for OSS)
  + Pingdom, or other monitoring service
  + Exception tracking service like Rollbar
  + Codeship, or other CI tools
