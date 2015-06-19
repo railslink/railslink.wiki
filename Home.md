@@ -10,8 +10,12 @@ Welcome to the railslink wiki!
 
 - Basic contents
  + Google Analytics
- + Open Graph meta tags
- + more description (esp for first-time Slack users)
+ + Who are we
+ + What is Slack?
+ + What kinds of channels do you have?
+ + How many members do you have?
+ + Where do the members come from?
+ + How to join
  + admin list
  + contributor list
  + open-source project (about this repo)
