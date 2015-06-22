@@ -36,22 +36,7 @@ Welcome to the railslink wiki!
 ## Design Inspiration Links
 
 [http://startupfoundation.co/hashtag_startup/](http://startupfoundation.co/hashtag_startup/)
-[https://buildwithcraft.com/community](https://buildwithcraft.com/community)
-[http://talkshopify.com/](http://talkshopify.com/)
-[http://fedsonslack.com/](http://fedsonslack.com/)
-[http://hashtagnomads.com/](http://hashtagnomads.com/)
-[http://hashtagror.instapage.com/](http://hashtagror.instapage.com/)
-[http://hashtagnomads.com/](http://hashtagnomads.com/)
-[http://onlinegeniuses.com/](http://onlinegeniuses.com/)
-[http://frontenddevelopers.org/](http://frontenddevelopers.org/)
-[https://larachat.co/](https://larachat.co/)
-[https://ghost.org/slack/](https://ghost.org/slack/)
-[http://ios-developers.io](http://ios-developers.io)
 
 
-## Content Links
-
-[http://ios-developers.io/team](http://ios-developers.io/team)
-[https://github.com/rubyfornewbies/code_of_conduct](https://github.com/rubyfornewbies/code_of_conduct)
 
 
