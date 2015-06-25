@@ -32,17 +32,8 @@
 
 - Twitter
   * https://twitter.com/railslink
-  * Strategy:
-    + follow users with ruby on rails bio
-    + what number of users we should follow, intellecta team can do that?
 - hacerknews
-    * https://news.ycombinator.com/item?id=9616498
-      + how many votes we need? how can we achieve?
-      + #startup guys suggested that you much be marketing channels of slack like bootstrap and others
 - reddit
-    * http://www.reddit.com/r/SlackHangouts/comments/37jx3n/rubyonrailslink_slack_chat/
-      http://www.reddit.com/r/rails/
-      http://www.reddit.com/r/rails/comments/32s7gy/any_irc_community_or_similar_kind_for_asking/
 - producthunt.com
 
 ## Roadmap
