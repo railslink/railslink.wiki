@@ -5,18 +5,12 @@
 - David
 - Morio
 - Matthew
-
-** ------ Intellecta.co (Team)----- **
-- Nauman
-- Aman
-- Ali
-- Ali Taha
-- Nawfil
+- put other admin names here
 
 
 ## Member Status (TBD)
 
-- founder (Nauman, ??, fill your name here if you want full time on this project, i want this project to turn into profit as well)
+- founder
 - Admin 
   * Will dedicate time in different activities like, podcasts, newsletters, discussions etc
   * its one of my main projects
