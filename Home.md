@@ -1,4 +1,4 @@
-Welcome to the railslink wiki!
+Welcome to railslink wiki!
 
 Join our Slack channel from http://www.rubyonrails.link/
 
@@ -7,7 +7,7 @@ Join our Slack channel from http://www.rubyonrails.link/
 ## For people without push access
 
 1. Fork the repo
-2. Send pull request to `develop` branch
+2. Send pull request to `master` branch
 
 ## For people who have push access
 
@@ -17,14 +17,10 @@ Join our Slack channel from http://www.rubyonrails.link/
 
 # Roadmap
 
-- Static Contents
+- Contents
  + What is Slack? (for people new to Slack)
  + member list (for members who want to be public)
- + Map showing member countries
-
-- Dynamic Contents
- + Live total member count
- + Live channel list & recent messages
+ + Map showing member timezones
  + OAuth powered content
 
 - Integration
@@ -32,5 +28,3 @@ Join our Slack channel from http://www.rubyonrails.link/
  + Exception tracking service like Rollbar
  + Sauce Labs (free for OSS)
  + Detectify
-
-
