@@ -19,8 +19,7 @@ Join our Slack channel from http://www.rubyonrails.link/
 
 - Contents
  + What is Slack? (for people new to Slack)
- + member list (for members who want to be public)
- + Map showing member timezones
+ + Member list (for members who want to be public)
  + OAuth powered content
 
 - Integration
