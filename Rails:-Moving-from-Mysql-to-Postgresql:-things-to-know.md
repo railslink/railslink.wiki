@@ -4,7 +4,6 @@
 - Review all code that uses the sql `GROUP BY`. Mysql is liberal with GROUP BY (until 5.7) - it allows you to select a column that is *not* part of the GROUP BY clause, which is incorrect. Postgresql doesn't allow this. 
 - Mysql `LIKE` is case insensitive. Postgresql is case sensitive. If your code depends on case insensitive matching, use `ILIKE`
 
-
 # Features to use
 
 - Db-migrations are transnational in Postgres. This means, if a migration fails, it is rolled back entirely. This is a big win. (Nothing needs to be done to use this. Added just so we can be thankful)
